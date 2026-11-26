@@ -1,4 +1,4 @@
-# Boykisser Texture Pack
+# Boykisser Texture Pack ![Downloads](https://img.shields.io/github/downloads/SzczupakUser/Boykisser_Texture_pack/total)
 
 A Boykisser-themed texture pack for Geometry Dash 2.2. It is made from edited images, with many sprites reshaped and almost every button is recoloured or has its own Boykisser style.
 
@@ -17,12 +17,12 @@ Some images from the pack:
 **Shown steps are designed for Windows systems, however it doesn't change much on other systems**
 
 Installing the File
-1. Go to the releases tab: https://github.com/SzczupakUser/Boykisser_Texture_pack/releases
+1. Go to the [releases tab](https://github.com/SzczupakUser/Boykisser_Texture_pack/releases)
 2. Choose your game version
 3. Download the .zip file
 
 There are 2 main methods to implement the texture pack in your game:
-1. By installing **Geode**, and **Texture loader** mod for gd (**recommended**)
+1. By installing **Geode**, and **Texture loader** mod for GD (**recommended**)
 2. Doing it manually by placing the files in the game’s Resources folder (**fast, no mods needed**)
 
 ### Implementing the texture pack by geode
@@ -57,8 +57,20 @@ There are 2 main methods to implement the texture pack in your game:
 
 **If you want to undo the changes just click "Verify integrity of game files" in the game properties (right-click game -> Properties -> Installed Files -> Verify integrity of game files)**
 
-### Possible bugs
-If your icon is not in white color the boykisser image on the icon will be in the same color, so if you want the original just use white icon color (You get it by completing Time Machine on practice mode)
+### Known issues
+
+**Only the background changes / the pack looks wrong or incomplete:**
+
+The pack is made for high resolution. Set the game's texture quality to High and try again. If it still doesn't work, open an issue and attach a screenshot so we can find the problem.
+
+**Icon colour:**
+
+If your icon is not in white colour, the Boykisser image on the icon will be in the same colour. If you want the original, use a white icon colour (you get it by completing Time Machine in practice mode).
+
+## Other tools
+Making your own texture packs? I also made a free converter that moves Geometry Dash sprite sheets between game versions (1.9 up to the newest):
+[GD sprite sheets converter](https://github.com/SzczupakUser/Geometry-Dash-ALL-VERSIONS-sprite-sheets-converter)
+
 
 ## Credits
 - Pack by SzczupakUser (Szczupak)
