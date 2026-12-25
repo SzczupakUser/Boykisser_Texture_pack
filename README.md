@@ -1,14 +1,6 @@
 # Boykisser Texture Pack ![Downloads](https://img.shields.io/github/downloads/SzczupakUser/Boykisser_Texture_pack/total)
-🎄 A Christmas present is coming!
 
-The Boykisser Texture Pack has passed 1,000 downloads! Thank you so much to everyone who downloaded it and liked it. I didn't expect so many of you.
-
-To say thanks, I have a present for you: a new update, coming tomorrow, December 25th, with 5 new icons, lots of new Boykisser sprites and some fixes.
-
-Special thanks to PoskekGD for making YouTube Shorts with the pack and sharing it!
-
-Merry Christmas! 🎁
---
+## New version has just released!<br><sub>More info about it, in the release description</sub>
 
 A Boykisser-themed texture pack for Geometry Dash 2.2. It is made from edited images, with many sprites reshaped and almost every button is recoloured or has its own Boykisser style.
 
@@ -71,7 +63,7 @@ There are 2 main methods to implement the texture pack in your game:
 
 **Only the background changes / the pack looks wrong or incomplete:**
 
-The pack is made for high resolution. Set the game's texture quality to High and try again. If it still doesn't work, open an issue and attach a screenshot so we can find the problem.
+The pack is now made for all the qualities not only the high resolution one, so this issue should not exist, but if it's still occurring feel free to tell me about it in the discussions or issues tab.
 
 **Icon colour:**
 
